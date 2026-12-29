@@ -1,0 +1,26 @@
+﻿{
+    "timestamp":  "2026-12-29T12:58:52.285+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "ps_version":  "5.1.26100.10248",
+    "at_null_count":  1,
+    "note":  "READ-ONLY probe: no task registered/started; uses existing built-in tasks to demonstrate the count artifact",
+    "examples":  [
+                     {
+                         "task_name":  "SilentCleanup",
+                         "task_path":  "\\Microsoft\\Windows\\DiskCleanup\\",
+                         "triggers_is_null":  true,
+                         "triggers_count_expr":  1,
+                         "xml_triggers_element":  "\u003cTriggers /\u003e"
+                     },
+                     {
+                         "task_name":  "ScheduledDefrag",
+                         "task_path":  "\\Microsoft\\Windows\\Defrag\\",
+                         "triggers_is_null":  true,
+                         "triggers_count_expr":  1,
+                         "xml_triggers_element":  "\u003cTriggers /\u003e"
+                     }
+                 ],
+    "system_task_total":  214,
+    "tasks_with_null_triggers":  57,
+    "tasks_with_count_expr_1":  162
+}
