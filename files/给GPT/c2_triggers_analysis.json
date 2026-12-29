@@ -1,0 +1,118 @@
+{
+ "generated_by": "ZCode 2026-12-29 (read-only assembly from existing evidence + read-only quirk probe)",
+ "question": "system_task_report.json register_task_inert.triggers=1 vs report wording '无触发器 inert'",
+ "registration_call": {
+  "script": "step6_register_run.ps1",
+  "call_lines": [
+   {
+    "line": 56,
+    "text": "Register-ScheduledTask -TaskName $TaskName -Action $action -Principal $principal -Settings $settings -Description (\"Phase A read-only SYSTEM probe run-id \" + $RunId) -Force | Out-Null"
+   }
+  ],
+  "count_lines": [
+   {
+    "line": 58,
+    "text": "@{ state=[string]$t.State; triggers=@($t.Triggers).Count; action_execute=[string]$t.Actions[0].Execute; action_args=[string]$t.Actions[0].Arguments; principal=[string]$t.Principal.UserId; runlevel=[string]$t.Principal.RunLevel; exec_limit=[string]$t.Settings.ExecutionTimeLimit }"
+   }
+  ],
+  "start_lines": [
+   {
+    "line": 85,
+    "text": "Start-ScheduledTask -TaskName $TaskName"
+   }
+  ],
+  "unregister_lines": [
+   {
+    "line": 160,
+    "text": "Unregister-ScheduledTask -TaskName $TaskName -Confirm:$false -ErrorAction Stop"
+   }
+  ],
+  "all_trigger_related_refs_in_phasea_scripts": {
+   "ps_system_probe.ps1": [
+    "Unregister-ScheduledTask"
+   ],
+   "step6_register_run.ps1": [
+    "Register-ScheduledTask",
+    "Start-ScheduledTask"
+   ]
+  },
+  "has_New_ScheduledTaskTrigger_anywhere": false,
+  "has_minus_Trigger_param_anywhere": false
+ },
+ "recorded_at_registration": {
+  "runlevel": "Highest",
+  "principal": "SYSTEM",
+  "action_execute": "powershell.exe",
+  "exec_limit": "PT10M",
+  "state": "Ready",
+  "action_args": "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"C:\\ProgramData\\BenchPilot-PhaseA\\stageb-phasea-20261228-2135\\phasea_system_probe.ps1\" -RunId stageb-phasea-20261228-2135 -OutDir \"D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\evidence-stageb\\r1r4\\stageb-phasea-20261228-2135\\R2\\raw_system\" -TaskName BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+  "triggers": 1
+ },
+ "recorded_at_stage2": {
+  "script_sha256": "ba1cf17be41f5c6649ba10044e42dfb5e1d7042758266b6d4c1bb5fd95e3723f",
+  "principal": "SYSTEM",
+  "task_sddl": "O:S-1-5-21-1412413870-2326339522-2936311791-1001G:S-1-5-21-1412413870-2326339522-2936311791-513D:(A;ID;0x1f019f;;;BA)(A;ID;0x1f019f;;;SY)(A;ID;FA;;;S-1-5-21-1412413870-2326339522-2936311791-1001)(A;;FR;;;SY)",
+  "state": "Ready"
+ },
+ "timeline": {
+  "start_task_explicit": {
+   "state_before": "Ready",
+   "started_at": "2026-12-28T22:44:48.123+08:00"
+  },
+  "probe_result": {
+   "errors": [],
+   "run_id": "stageb-phasea-20261228-2135",
+   "files": [],
+   "started_at": "2026-12-28T22:44:48.886+08:00",
+   "status": "COMPLETED",
+   "task_name": "BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+   "finished_at": "2026-12-28T22:45:19.057+08:00",
+   "self_unregister": "SUCCESS"
+  },
+  "probe_log_first_line": "2026-12-28T22:44:48.897+08:00 probe start user=NT AUTHORITY\\SYSTEM",
+  "probe_log_probe_start_lines": [
+   "2026-12-28T22:44:48.897+08:00 probe start user=NT AUTHORITY\\SYSTEM"
+  ],
+  "probe_log_last_line": "2026-12-28T22:45:21.017+08:00 self_unregister SUCCESS",
+  "wait_task": {
+   "self_unregister": "SUCCESS",
+   "status": "COMPLETED",
+   "finished_at": "2026-12-28T22:45:19.057+08:00",
+   "last_state": "Running"
+  },
+  "verify_no_task_residue": {
+   "task_exists": false
+  },
+  "cleanup_protected_dir": {
+   "dir_exists": false
+  }
+ },
+ "powershell_quirk_probe": {
+  "timestamp": "2026-12-29T12:58:52.285+08:00",
+  "identity": "LAPTOP-7UVF08QB\\Lenovo",
+  "ps_version": "5.1.26100.10248",
+  "at_null_count": 1,
+  "note": "READ-ONLY probe: no task registered/started; uses existing built-in tasks to demonstrate the count artifact",
+  "examples": [
+   {
+    "task_name": "SilentCleanup",
+    "task_path": "\\Microsoft\\Windows\\DiskCleanup\\",
+    "triggers_is_null": true,
+    "triggers_count_expr": 1,
+    "xml_triggers_element": "<Triggers />"
+   },
+   {
+    "task_name": "ScheduledDefrag",
+    "task_path": "\\Microsoft\\Windows\\Defrag\\",
+    "triggers_is_null": true,
+    "triggers_count_expr": 1,
+    "xml_triggers_element": "<Triggers />"
+   }
+  ],
+  "system_task_total": 214,
+  "tasks_with_null_triggers": 57,
+  "tasks_with_count_expr_1": 162
+ },
+ "conclusion": "triggers=1 is a counting artifact of @($null).Count == 1; Register-ScheduledTask was called without -Trigger; no New-ScheduledTaskTrigger anywhere; task was Ready before explicit start; probe_log shows a single probe start at 22:44:48.897 after explicit start 22:44:48.123. Original task XML was NOT saved before self-unregister and the task no longer exists; raw XML cannot be produced without re-registering (not done).",
+ "revised_wording": "注册时未传入 -Trigger（step6_register_run.ps1 第 56 行），任务对象无触发器（Triggers=$null，等价 XML <Triggers />）；State=Ready；经 Stage-2 核验后由 Start-ScheduledTask 显式启动。system_task_report.json 中 triggers=1 系 @($t.Triggers).Count 在 $null 上的计数假象（PowerShell @($null).Count=1；本机 57 个无触发器内置任务同样计数为 1，其任务 XML 为 <Triggers />），不代表存在触发器。原始任务 XML 未保存（任务自注销后已不存在），无法直接出示。"
+}
