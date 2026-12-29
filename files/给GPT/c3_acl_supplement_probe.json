@@ -1,0 +1,102 @@
+﻿{
+    "timestamp":  "2026-12-29T12:59:06.855+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "is_admin":  false,
+    "note":  "READ-ONLY supplement probe 2026-12-29: parent/ancestor ACL + existence + reparse flags; no writes",
+    "paths":  [
+                  {
+                      "path":  "C:\\ProgramData",
+                      "exists":  true,
+                      "owner":  "NT AUTHORITY\\SYSTEM",
+                      "protected":  true,
+                      "reparse":  false,
+                      "attributes":  "Hidden, Directory, NotContentIndexed",
+                      "access":  [
+                                     {
+                                         "type":  "Allow",
+                                         "identity":  "CREATOR OWNER",
+                                         "rights":  "268435456",
+                                         "inherited":  false,
+                                         "inherit_flags":  "ContainerInherit, ObjectInherit",
+                                         "propagation":  "InheritOnly"
+                                     },
+                                     {
+                                         "type":  "Allow",
+                                         "identity":  "NT AUTHORITY\\SYSTEM",
+                                         "rights":  "FullControl",
+                                         "inherited":  false,
+                                         "inherit_flags":  "ContainerInherit, ObjectInherit",
+                                         "propagation":  "None"
+                                     },
+                                     {
+                                         "type":  "Allow",
+                                         "identity":  "BUILTIN\\Administrators",
+                                         "rights":  "FullControl",
+                                         "inherited":  false,
+                                         "inherit_flags":  "ContainerInherit, ObjectInherit",
+                                         "propagation":  "None"
+                                     },
+                                     {
+                                         "type":  "Allow",
+                                         "identity":  "BUILTIN\\Users",
+                                         "rights":  "ReadAndExecute, Synchronize",
+                                         "inherited":  false,
+                                         "inherit_flags":  "ContainerInherit, ObjectInherit",
+                                         "propagation":  "None"
+                                     },
+                                     {
+                                         "type":  "Allow",
+                                         "identity":  "BUILTIN\\Users",
+                                         "rights":  "Write",
+                                         "inherited":  false,
+                                         "inherit_flags":  "ContainerInherit",
+                                         "propagation":  "None"
+                                     }
+                                 ]
+                  },
+                  {
+                      "path":  "C:\\ProgramData\\BenchPilot-PhaseA",
+                      "exists":  false,
+                      "owner":  null,
+                      "protected":  null,
+                      "reparse":  null,
+                      "attributes":  null,
+                      "access":  [
+
+                                 ]
+                  },
+                  {
+                      "path":  "C:\\ProgramData\\bench-pilot-guard",
+                      "exists":  false,
+                      "owner":  null,
+                      "protected":  null,
+                      "reparse":  null,
+                      "attributes":  null,
+                      "access":  [
+
+                                 ]
+                  },
+                  {
+                      "path":  "C:\\Windows\\System32\\Tasks\\BenchPilot-PhaseA-Probe-stageb-phasea-20261228-2135",
+                      "exists":  false,
+                      "owner":  null,
+                      "protected":  null,
+                      "reparse":  null,
+                      "attributes":  null,
+                      "access":  [
+
+                                 ]
+                  },
+                  {
+                      "path":  "C:\\Windows\\System32\\Tasks\\BenchPilot-1a-Guard-FaultTest-20261227",
+                      "exists":  false,
+                      "owner":  null,
+                      "protected":  null,
+                      "reparse":  null,
+                      "attributes":  null,
+                      "access":  [
+
+                                 ]
+                  }
+              ]
+}
