@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-29T12:59:25",
+ "generated_by": "ZCode independent recompute 2026-12-29 (read-only)",
+ "zip_local": {
+  "path": "D:/desk-top/NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\evidence-stageb\\r1r4\\phasea-evidence-stageb-phasea-20261228-2135.zip",
+  "bytes": 6937543,
+  "sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c"
+ },
+ "zip_downloaded_from_github": {
+  "path": "D:/desk-top/NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\dl-verify\\phasea-evidence.zip",
+  "exists": true,
+  "bytes": 6937543,
+  "sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c"
+ },
+ "zip_local_equals_downloaded": true,
+ "zip_verification": {
+  "entries_total": 75,
+  "files_total": 75,
+  "testzip": null,
+  "manifest_rows": 73,
+  "manifest_verified": 73,
+  "bad": [],
+  "extra_files_not_in_manifest": [],
+  "manifest_missing_in_zip": [],
+  "manifest_sha256": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd",
+  "manifest_sha256_companion": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd  MANIFEST.sha256",
+  "manifest_sha_matches_companion": true
+ },
+ "disk_evidence_verification": {
+  "manifest_rows": 73,
+  "verified": 72,
+  "bad": [
+   {
+    "name": "reports/phasea_core.json",
+    "error": "MISMATCH"
+   }
+  ],
+  "extra_on_disk_not_in_manifest": [],
+  "manifest_missing_on_disk": [],
+  "manifest_sha256": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd",
+  "companion_content": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd  MANIFEST.sha256",
+  "delivery_record": {
+   "run_id": "stageb-phasea-20261228-2135",
+   "archive_file": "phasea-evidence-stageb-phasea-20261228-2135.zip",
+   "archive_bytes": 6937543,
+   "archive_sha256": "26cb9ee561ccd834aba758576e8b199bd8c019c59c0e3cd90894fc909be2316c",
+   "created_at": "2026-12-28T22:51:00+08:00",
+   "creator": "LAPTOP-7UVF08QB\\Lenovo",
+   "manifest_sha256": "7981fabc2aeeb6d0e3a7187ecac1a4340a1666ded6937454b7b1c67b1ab232fd",
+   "manifest_companion_sha256": "25b0d623020887d06e11907a4ff540e5498cb072a85555c526b42f478e2484a3",
+   "readback_verified": true,
+   "note": "delivery_record 位于归档外部（sibling），不进入归档；归档内包含 MANIFEST.sha256 与 MANIFEST.sha256.sha256。"
+  }
+ },
+ "release_assets": [
+  {
+   "tag": "v1",
+   "name": "givegpt.rar",
+   "size": 37940,
+   "state": "uploaded",
+   "updated_at": "2026-12-28T14:52:09Z"
+  },
+  {
+   "tag": "v1",
+   "name": "givegpt.rar.base64.txt",
+   "size": 51254,
+   "state": "uploaded",
+   "updated_at": "2026-12-28T14:52:14Z"
+  },
+  {
+   "tag": "v1",
+   "name": "phasea-evidence-stageb-phasea-20261228-2135.zip",
+   "size": 6937543,
+   "state": "uploaded",
+   "updated_at": "2026-12-28T14:56:49Z"
+  }
+ ]
+}
