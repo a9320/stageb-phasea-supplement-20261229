@@ -1,0 +1,99 @@
+{
+ "generated_by": "ZCode 2026-12-29 (read-only assembly from existing evidence)",
+ "collections": {
+  "user_1": {
+   "identity": "LAPTOP-7UVF08QB\\Lenovo",
+   "is_admin": true,
+   "ps_version": "5.1.26100.10248",
+   "culture": "zh-CN",
+   "store": "PersistentStore",
+   "collector_version": "phasea-collector-v1",
+   "schema_version": "firewall-canonical-v2.1",
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "user_2": {
+   "identity": "LAPTOP-7UVF08QB\\Lenovo",
+   "is_admin": true,
+   "ps_version": "5.1.26100.10248",
+   "culture": "zh-CN",
+   "store": "PersistentStore",
+   "collector_version": "phasea-collector-v1",
+   "schema_version": "firewall-canonical-v2.1",
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "system_1": {
+   "identity": "NT AUTHORITY\\SYSTEM",
+   "is_admin": true,
+   "ps_version": "5.1.26100.10248",
+   "culture": "zh-CN",
+   "store": "PersistentStore",
+   "collector_version": "phasea-system-probe-v1",
+   "schema_version": "firewall-canonical-v2.1",
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  },
+  "system_2": {
+   "identity": "NT AUTHORITY\\SYSTEM",
+   "is_admin": true,
+   "ps_version": "5.1.26100.10248",
+   "culture": "zh-CN",
+   "store": "PersistentStore",
+   "collector_version": "phasea-system-probe-v1",
+   "schema_version": "firewall-canonical-v2.1",
+   "stable": {
+    "stable": true,
+    "full_hashes": [
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+     "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+    ]
+   },
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+  }
+ },
+ "diff_user": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "diff_system": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "diff_cross": {
+  "only_a": 0,
+  "only_b": 0,
+  "field_mismatch": 0,
+  "filter_mismatch": 0
+ },
+ "same_identity_stable": true,
+ "cross_identity_equal": true,
+ "scope_statement": "本轮 user_1/user_2 采集在提升管理员会话中执行（is_admin=true，identity LAPTOP-7UVF08QB\\Lenovo）；system_1/system_2 为 NT AUTHORITY\\SYSTEM（经临时 SYSTEM 任务）。因此 R-2 证明的是提升管理员用户上下文与 SYSTEM 上下文一致；非提升普通用户上下文 NOT TESTED。",
+ "open_question": "D1 实际运行入口是否只在提升管理员会话下运行？若是，可把非提升普通用户场景记为范围外限制；若否，需补采两次非提升用户完整快照（本轮未做，等待 GPT/用户裁定与授权）。"
+}
