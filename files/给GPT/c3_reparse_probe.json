@@ -1,0 +1,55 @@
+﻿{
+    "timestamp":  "2026-12-29T13:00:11.293+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "note":  "READ-ONLY reparse/attribute probe 2026-12-29",
+    "items":  [
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\scripts",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\evidence-stageb\\1a",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\phasea\\scripts",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228\\phasea",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261228",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "D:\\desk-top\\NVIDIA DGX Spark黑客松",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Directory"
+                  },
+                  {
+                      "path":  "C:\\ProgramData",
+                      "exists":  true,
+                      "reparse":  false,
+                      "attributes":  "Hidden, Directory, NotContentIndexed"
+                  }
+              ]
+}
