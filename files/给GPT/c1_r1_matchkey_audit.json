@@ -1,0 +1,371 @@
+{
+ "generated_by": "ZCode offline audit (no system queries)",
+ "sources": [],
+ "snapshots": {
+  "persistent_pre": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+   "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  },
+  "persistent_full": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+   "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  },
+  "persistent_post": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+   "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+   "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  },
+  "active_pre": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+   "filter_hash": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+   "full_hash": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  },
+  "active_full": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+   "filter_hash": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+   "full_hash": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  },
+  "active_post": {
+   "count": 677,
+   "canonical_status": "OK",
+   "baseline_eligible": true,
+   "failure_count": 0,
+   "base_hash": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+   "filter_hash": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+   "full_hash": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d",
+   "hash_status": {
+    "base": "VALID",
+    "filter": "VALID",
+    "full": "VALID"
+   }
+  }
+ },
+ "key_audit": {
+  "persistent": {
+   "count": 677,
+   "rule_field_names": [
+    "Action",
+    "Direction",
+    "DisplayName",
+    "Enabled",
+    "InstanceID",
+    "Name",
+    "Profile"
+   ],
+   "field_presence": {
+    "Name": 677,
+    "DisplayName": 677,
+    "InstanceID": 677,
+    "Direction": 677,
+    "Action": 677,
+    "Enabled": 677,
+    "Profile": 677
+   },
+   "policy_store_source_in_raw": false,
+   "guid_field_in_raw": false,
+   "name_unique": true,
+   "name_duplicates": 0,
+   "instanceid_unique": true,
+   "instanceid_duplicates": 0,
+   "canonical_name_lower_unique": true,
+   "canonical_name_lower_duplicates": 0,
+   "name_eq_instanceid": 677,
+   "guid_form_names": 191,
+   "non_guid_form_names": 486,
+   "instanceid_guid_form": 191,
+   "guid_form_name_equals_instanceid_ignoring_case_braces": 191,
+   "non_guid_name_examples": [
+    "NETDIS-UPnPHost-Out-TCP",
+    "WFDPRINT-SPOOL-Out-Active",
+    "RemoteAssistance-Out-TCP",
+    "NETDIS-SSDPSrv-Out-UDP-Active",
+    "NETDIS-WSDEVNT-Out-TCP-Active",
+    "RemoteEventLogSvc-NP-In-TCP-NoScope",
+    "RemoteTask-In-TCP-NoScope",
+    "WFDPRINT-SPOOL-In-Active"
+   ],
+   "guid_name_examples": [
+    "{EB50250C-F276-4855-BE57-246EAB01EA11}",
+    "{CBC24B14-6D55-4376-844D-728FD2406789}",
+    "{93FC440A-B3FA-40D4-B8B9-D89D8C647419}"
+   ]
+  },
+  "active": {
+   "count": 677,
+   "rule_field_names": [
+    "Action",
+    "Direction",
+    "DisplayName",
+    "Enabled",
+    "InstanceID",
+    "Name",
+    "Profile"
+   ],
+   "field_presence": {
+    "Name": 677,
+    "DisplayName": 677,
+    "InstanceID": 677,
+    "Direction": 677,
+    "Action": 677,
+    "Enabled": 677,
+    "Profile": 677
+   },
+   "policy_store_source_in_raw": false,
+   "guid_field_in_raw": false,
+   "name_unique": true,
+   "name_duplicates": 0,
+   "instanceid_unique": true,
+   "instanceid_duplicates": 0,
+   "canonical_name_lower_unique": true,
+   "canonical_name_lower_duplicates": 0,
+   "name_eq_instanceid": 677,
+   "guid_form_names": 191,
+   "non_guid_form_names": 486,
+   "instanceid_guid_form": 191,
+   "guid_form_name_equals_instanceid_ignoring_case_braces": 191,
+   "non_guid_name_examples": [
+    "NETDIS-UPnPHost-Out-TCP",
+    "WFDPRINT-SPOOL-Out-Active",
+    "RemoteAssistance-Out-TCP",
+    "NETDIS-SSDPSrv-Out-UDP-Active",
+    "NETDIS-WSDEVNT-Out-TCP-Active",
+    "RemoteEventLogSvc-NP-In-TCP-NoScope",
+    "RemoteTask-In-TCP-NoScope",
+    "WFDPRINT-SPOOL-In-Active"
+   ],
+   "guid_name_examples": [
+    "{EB50250C-F276-4855-BE57-246EAB01EA11}",
+    "{CBC24B14-6D55-4376-844D-728FD2406789}",
+    "{93FC440A-B3FA-40D4-B8B9-D89D8C647419}"
+   ]
+  },
+  "cross_store_same_name_set": true
+ },
+ "recompute_diff": {
+  "canonical_name_lower": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0,
+   "key_unique_a": true,
+   "key_unique_b": true
+  },
+  "instance_id_exact": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0,
+   "key_unique_a": true,
+   "key_unique_b": true
+  },
+  "name_exact": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0,
+   "key_unique_a": true,
+   "key_unique_b": true
+  },
+  "name_plus_instanceid": {
+   "only_a": 0,
+   "only_b": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0,
+   "key_unique_a": true,
+   "key_unique_b": true
+  }
+ },
+ "code_refs": {
+  "step_finalize_compare_canon": [
+   [
+    73,
+    "def compare_canon(a, b):"
+   ],
+   [
+    75,
+    "ma = {r[\"canonical_name_lower\"]: r for r in a[\"rules\"]}"
+   ]
+  ],
+  "step_finalize_compare_key_lines": [
+   [
+    74,
+    "\"\"\"Compare two canonical results by canonical_name_lower. Return diff dict.\"\"\""
+   ],
+   [
+    75,
+    "ma = {r[\"canonical_name_lower\"]: r for r in a[\"rules\"]}"
+   ],
+   [
+    76,
+    "mb = {r[\"canonical_name_lower\"]: r for r in b[\"rules\"]}"
+   ],
+   [
+    82,
+    "field_mismatch.append({\"canonical_name_lower\": k, \"a\": ra[\"normalized\"], \"b\": rb[\"normalized\"]})"
+   ],
+   [
+    87,
+    "filter_mismatch.append({\"canonical_name_lower\": k, \"a\": fa, \"b\": fb})"
+   ],
+   [
+    145,
+    "r1_persistent = {\"count\": pc[\"count\"], \"canonical_status\": pc[\"canonical_status\"], \"hash_status\": pc[\"hash_status\"], \"base_hash\": pc[\"base_hash\"], \"filter_hash\": pc[\"filter_hash\"], \"full_hash\": pc[\"full_hash\"], \"rules\": [{\"name\": r[\"name\"], \"canonical_name_lower\": r[\"canonical_name_lower\"], \"instance_id\": r[\"instance_id\"], \"normalized\": r[\"normalized\"]} for r in pc[\"rules\"]]}"
+   ],
+   [
+    146,
+    "r1_active = {\"count\": ac[\"count\"], \"canonical_status\": ac[\"canonical_status\"], \"hash_status\": ac[\"hash_status\"], \"base_hash\": ac[\"base_hash\"], \"filter_hash\": ac[\"filter_hash\"], \"full_hash\": ac[\"full_hash\"], \"rules\": [{\"name\": r[\"name\"], \"canonical_name_lower\": r[\"canonical_name_lower\"], \"instance_id\": r[\"instance_id\"], \"normalized\": r[\"normalized\"]} for r in ac[\"rules\"]]}"
+   ]
+  ],
+  "phasea_lib_normalize_name": [
+   [
+    171,
+    "def normalize_name(raw):"
+   ]
+  ],
+  "phasea_lib_duplicate_check": [
+   [
+    255,
+    "failures.append({\"rule\": r.get(\"Name\"), \"error\": \"duplicate canonical_name_lower %s\" % cn})"
+   ]
+  ],
+  "phasea_lib_guid_re": [
+   [
+    169,
+    "GUID_RE = re.compile(r\"^\\{?([0-9a-fA-F]{8})-([0-9a-fA-F]{4})-([0-9a-fA-F]{4})-([0-9a-fA-F]{4})-([0-9a-fA-F]{12})\\}?$\")"
+   ]
+  ]
+ },
+ "recompute_matches_saved_summary": {
+  "persistent_hashes_equal": true,
+  "active_hashes_equal": true,
+  "saved_summary": {
+   "run_id": "stageb-phasea-20261228-2135",
+   "persistent_count": 677,
+   "active_count": 677,
+   "persistent_hashes": {
+    "base": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+    "filter": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+    "full": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "active_hashes": {
+    "base": "b626bf4d717514391893756b50ce4436df97658b29d6fa41576f164a66434e8e",
+    "filter": "6bb0cdd802d489584bd1cf313e2e5f2091c6e1df60706220a914cca9fdf5b56f",
+    "full": "54472d52db88a3c61fcd90a91062c7bbc24fff8bed5861f65ae5a7d8ee365f3d"
+   },
+   "only_persistent": 0,
+   "only_active": 0,
+   "field_mismatch": 0,
+   "filter_mismatch": 0,
+   "pre_post_stable": {
+    "persistent": true,
+    "active": true
+   },
+   "note": "ActiveStore 仅只读对照，不修改/同步/合并；两 Store 结果不得直接混为一个 hash。"
+  }
+ },
+ "pre_post_stable_recomputed": {
+  "persistent": true,
+  "active": true
+ },
+ "recompute_diff_saved_json": {
+  "r1_only_persistent": {
+   "rules": []
+  },
+  "r1_only_active": {
+   "rules": []
+  },
+  "r1_field_mismatch": {
+   "count": 0,
+   "items": []
+  },
+  "r1_filter_mismatch": {
+   "count": 0,
+   "items": []
+  },
+  "r1_query_failures": {
+   "class_level_enumeration_failures": [
+    {
+     "class": "Address",
+     "type": "class_level_enumeration_query_failed",
+     "error": "拒绝访问。 ",
+     "cmdlet": "Get-NetFirewallAddressFilter",
+     "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+    },
+    {
+     "class": "Port",
+     "type": "class_level_enumeration_query_failed",
+     "error": "拒绝访问。 ",
+     "cmdlet": "Get-NetFirewallPortFilter",
+     "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+    },
+    {
+     "class": "Interface",
+     "type": "class_level_enumeration_query_failed",
+     "error": "拒绝访问。 ",
+     "cmdlet": "Get-NetFirewallInterfaceFilter",
+     "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+    },
+    {
+     "class": "InterfaceType",
+     "type": "class_level_enumeration_query_failed",
+     "error": "拒绝访问。 ",
+     "cmdlet": "Get-NetFirewallInterfaceTypeFilter",
+     "note": "non-admin direct enumeration without -AssociatedNetFirewallRule returned access denied; per-rule association queries succeeded in sample (see r3_discovery_objects.json)"
+    }
+   ],
+   "collection_query_failures": [],
+   "unrecognized_fields": []
+  }
+ },
+ "key_equivalence": {
+  "cn_equals_instanceid_lower_ignoring_braces": true,
+  "cn_count": 677
+ }
+}
