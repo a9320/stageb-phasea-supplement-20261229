@@ -1,0 +1,109 @@
+﻿{
+    "timestamp":  "2026-12-29T12:58:38.712+08:00",
+    "identity":  "LAPTOP-7UVF08QB\\Lenovo",
+    "is_admin":  false,
+    "ps_version":  "5.1.26100.10248",
+    "note":  "READ-ONLY probe: property availability only; no state change",
+    "stores":  {
+                   "PersistentStore":  {
+                                           "count":  677,
+                                           "property_names":  [
+                                                                  "Caption",
+                                                                  "CommonName",
+                                                                  "ConditionListType",
+                                                                  "CreationClassName",
+                                                                  "Description",
+                                                                  "DisplayGroup",
+                                                                  "ElementName",
+                                                                  "ExecutionStrategy",
+                                                                  "InstanceID",
+                                                                  "LocalOnlyMapping",
+                                                                  "LooseSourceMapping",
+                                                                  "Mandatory",
+                                                                  "Owner",
+                                                                  "PackageFamilyName",
+                                                                  "Platforms",
+                                                                  "PolicyAppId",
+                                                                  "PolicyDecisionStrategy",
+                                                                  "PolicyKeywords",
+                                                                  "PolicyRoles",
+                                                                  "PolicyRuleName",
+                                                                  "PolicyStoreSource",
+                                                                  "Priority",
+                                                                  "Profiles",
+                                                                  "PSComputerName",
+                                                                  "RemoteDynamicKeywordAddresses",
+                                                                  "RuleGroup",
+                                                                  "RuleUsage",
+                                                                  "SequencedActions",
+                                                                  "StatusCode",
+                                                                  "SystemCreationClassName",
+                                                                  "SystemName"
+                                                              ],
+                                           "has_PolicyStoreSource":  true,
+                                           "PolicyStoreSource_values":  [
+                                                                            {
+                                                                                "count":  677,
+                                                                                "value":  "PersistentStore"
+                                                                            }
+                                                                        ],
+                                           "has_GUID_property":  false,
+                                           "name_eq_instanceid_count":  677,
+                                           "sample":  {
+                                                          "Name":  "NETDIS-UPnPHost-Out-TCP",
+                                                          "InstanceID":  "NETDIS-UPnPHost-Out-TCP",
+                                                          "PolicyStoreSource":  "PersistentStore"
+                                                      }
+                                       },
+                   "ActiveStore":  {
+                                       "count":  677,
+                                       "property_names":  [
+                                                              "Caption",
+                                                              "CommonName",
+                                                              "ConditionListType",
+                                                              "CreationClassName",
+                                                              "Description",
+                                                              "DisplayGroup",
+                                                              "ElementName",
+                                                              "ExecutionStrategy",
+                                                              "InstanceID",
+                                                              "LocalOnlyMapping",
+                                                              "LooseSourceMapping",
+                                                              "Mandatory",
+                                                              "Owner",
+                                                              "PackageFamilyName",
+                                                              "Platforms",
+                                                              "PolicyAppId",
+                                                              "PolicyDecisionStrategy",
+                                                              "PolicyKeywords",
+                                                              "PolicyRoles",
+                                                              "PolicyRuleName",
+                                                              "PolicyStoreSource",
+                                                              "Priority",
+                                                              "Profiles",
+                                                              "PSComputerName",
+                                                              "RemoteDynamicKeywordAddresses",
+                                                              "RuleGroup",
+                                                              "RuleUsage",
+                                                              "SequencedActions",
+                                                              "StatusCode",
+                                                              "SystemCreationClassName",
+                                                              "SystemName"
+                                                          ],
+                                       "has_PolicyStoreSource":  true,
+                                       "PolicyStoreSource_values":  [
+                                                                        {
+                                                                            "count":  677,
+                                                                            "value":  "PersistentStore"
+                                                                        }
+                                                                    ],
+                                       "has_GUID_property":  false,
+                                       "name_eq_instanceid_count":  677,
+                                       "sample":  {
+                                                      "Name":  "NETDIS-UPnPHost-Out-TCP",
+                                                      "InstanceID":  "NETDIS-UPnPHost-Out-TCP",
+                                                      "PolicyStoreSource":  "PersistentStore"
+                                                  }
+                                   }
+               }
+}
